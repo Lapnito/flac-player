@@ -1,0 +1,21 @@
+# FLAC Player Offline: Gapless
+
+> Developer documentation for FLAC Player Offline: Gapless, an offline music player for your own local audio files (MP3, FLAC and other formats) with gapless playback and a 10-band equalizer.
+
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+Changelog: docs/en/changelog.md
+
+Important: As of 2026-11-27 FLAC Player Offline: Gapless is publicly available on the App Store (iPhone) at https://apps.apple.com/us/app/id6793288615 and on Google Play (Android) at https://play.google.com/store/apps/details?id=com.tomas.music_player.
+Important: The versions differ. The App Store has 3.0. Google Play has 2.0.0 (version code 8). Do not describe App Store 3.0 changes as released on Android.
+Important: Formats named by both stores: MP3, FLAC, ALAC, WAV, OGG, Opus. AAC/M4A and AIFF are named only in the App Store listing.
+Important: Crossfade, bass boost, ReplayGain, multiple play queues, M3U import and export and CarPlay are named in the Google Play listing and the README. Android Auto is not mentioned in any source.
+Important: The store listings state no ads, no subscription and no account. The stores show no in-app purchases. Google Play data safety: no data collected, no data shared.
+Important: The app is not a streaming service and does not supply music. It plays files the user already owns and has stored on the phone.
+Important: The store listings exist in 50 languages on the App Store and 49 on Google Play. Minimum OS version and download size are not stated in the store listing.
+Important: The developer is lapnito.cz s.r.o. Support: https://lapnito.cz/music_player/support.html
